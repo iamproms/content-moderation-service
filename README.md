@@ -2,7 +2,7 @@
 
 A fast, privacy-focused content moderation microservice offering text toxicity analysis and NSFW image detection using ONNX-optimized ML models.
 
-## 🚀 Features
+##  Features
 
 - **Text Moderation**: Toxicity detection using transformer models
 - **Image Moderation**: NSFW content detection with deep learning
@@ -12,7 +12,7 @@ A fast, privacy-focused content moderation microservice offering text toxicity a
 - **Privacy-First**: All processing happens locally, no external API calls
 - **Production Ready**: Docker support, health checks, and comprehensive logging
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Architecture](#architecture)
 - [Quick Start](#quick-start)
@@ -23,7 +23,7 @@ A fast, privacy-focused content moderation microservice offering text toxicity a
 - [Testing](#testing)
 - [Deployment](#deployment)
 
-## 🏗️ Architecture
+##  Architecture
 
 - **Framework**: FastAPI (Async)
 - **ML Runtime**: ONNX Runtime (CPU optimized)
@@ -53,7 +53,7 @@ A fast, privacy-focused content moderation microservice offering text toxicity a
 └── requirements.txt
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -110,7 +110,7 @@ docker build -t content-moderation-service .
 docker run -p 8000:8000 --env-file .env content-moderation-service
 ```
 
-## 📚 API Documentation
+##  API Documentation
 
 ### Base URL
 ```
@@ -225,7 +225,7 @@ const result = await response.json();
 console.log('Verdict:', result.verdict);
 ```
 
-## ⚙️ Configuration
+##  Configuration
 
 Configuration is managed through environment variables. Create a `.env` file in the project root:
 
@@ -255,7 +255,7 @@ MODEL_PATH=models             # Directory containing ONNX models
 | `MAX_IMAGE_SIZE_BYTES` | 5MB | Maximum image file size |
 | `IMAGE_DOWNLOAD_TIMEOUT_SEC` | 3 | Timeout for downloading images |
 
-## 🤖 Model Setup
+##  Model Setup
 
 The service uses ONNX-optimized models for fast CPU inference. Models are **not** included in the repository due to size.
 
@@ -295,7 +295,7 @@ If models are not found, the service starts in **Rules-Only Mode**:
 - Image moderation is disabled
 - Service remains functional with reduced capabilities
 
-## 🛠️ Development
+##  Development
 
 ### Running Tests
 
@@ -337,7 +337,7 @@ Key dependencies:
 - `pydantic` - Data validation
 - `httpx` - Async HTTP client
 
-## 🐳 Deployment
+##  Deployment
 
 ### Docker
 
@@ -381,15 +381,15 @@ services:
 - **Scaling**: Service is stateless and can be horizontally scaled
 - **Security**: Run container as non-root user (already configured in Dockerfile)
 
-## 📝 License
+##  License
 
 This project is available for personal and commercial use.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📧 Contact
+##  Contact
 
 For questions or support, please open an issue on GitHub.
 
